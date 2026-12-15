@@ -1,0 +1,12 @@
+{
+  "name": "gopalaswamy-automated-portfolio",
+  "version": "1.0.0",
+  "description": "Automated Google Drive-synced portfolio with Dexter AI chatbot",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": "22.x"
+  }
+}
